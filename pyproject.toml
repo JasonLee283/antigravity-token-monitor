@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antigravity-token-monitor"
+version = "1.0.0"
+description = "Real-time, zero-dependency context window & token usage monitor for Google Antigravity 2.0."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Antigravity Community" }
+]
+keywords = [
+    "antigravity",
+    "google-antigravity",
+    "gemini",
+    "token-monitor",
+    "context-window",
+    "sidecar",
+    "ai-agent"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: User Interfaces",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+[project.urls]
+Homepage = "https://github.com/google-antigravity"
+
+[project.scripts]
+antigravity-token-monitor = "main:main"

@@ -1,0 +1,7 @@
+{
+  "description": "Antigravity Real-Time Context & Token Usage Monitor",
+  "display_name": "Token Monitor",
+  "command": "python",
+  "args": ["main.py"],
+  "restart_policy": "always"
+}
